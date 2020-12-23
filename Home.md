@@ -7,4 +7,4 @@
 * Option to start with Windows
 * Option to minimize to taskbar
 * Configuration file that includes above + window position
-* Neon glow effect for active time words
+* <del>Neon glow effect for active time words</del> <b> - DONE!</b>
