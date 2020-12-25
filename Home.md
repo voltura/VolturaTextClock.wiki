@@ -8,7 +8,7 @@
 - Start with Windows
 - Minimize to taskbar
 - Start minimized
-- Check for updates (checkbox + button 'Check now')
+- Automatically check for updates (checkbox + button 'Check now')
 - <del>Option to pin / unpin (Always on top)</del> <b> - DONE!</b>
 * <del>Feature: Remember window position</del>
 * <del>Feature: Neon glow effect for active time words</del> <b> - DONE!</b>
@@ -26,7 +26,8 @@
 * Customize Confirmation Message box
 * Move main form by click and drag anywhere
 * Checkboxes text to have transparent background but still be clickable
-* Context menu when minimized in taskbar to restore, close, about, settings
+* Context menu when right click on taskbar icon to restore, close, about, settings
+* Left click on taskbar icon => toggle main form visibility
 * <b>Windows Installer (.MSI) with:</b>
 - Copyright text + contributions
 - Choose destination folder
