@@ -23,6 +23,7 @@
 * Cleanup icons / images to have transparent background
 * Move program settings to subfolder with program name
 * <b>Add about form with:</b>
+- Version, copyright text
 - Web link to application web page
 - Donations link
 - Copyright text
@@ -54,3 +55,6 @@
 - Option (checkbox, default: unchecked) 'Also display numeric time', if checked, display time on main form below clock text
 - Neon flicker (option checkbox, default: off/unchecked)
 - Theme support (Select existing template, edit, create) (fonts, colors, glow, flicker, background image)
+- Context menu option: Request new feature
+- Context menu option: Report a bug
+- Context menu option: Help (application usage)
