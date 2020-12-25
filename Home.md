@@ -2,13 +2,16 @@
 
 ## Roadmap to official release:
 * Rename application - name <b>TBD</b>
-* Feature: Font and font color selection (config)
 * Custom background image + select image from embedded templates
-* <b>Options:</b> 
+* <b>Options/settings:</b> 
+- Clock text language dropdown (English, Swedish)
 - Start with Windows
 - Minimize to taskbar
 - Start minimized
 - Automatically check for updates (checkbox + button 'Check now')
+- Font selection (selected monospace system fonts in custom dropdown)
+- Font color selection (select color by palette, color visible in options)
+- Font glow on/off (default on)
 - <del>Option to pin / unpin (Always on top)</del> <b> - DONE!</b>
 * <del>Feature: Remember window position</del>
 * <del>Feature: Neon glow effect for active time words</del> <b> - DONE!</b>
@@ -28,13 +31,22 @@
 * Checkboxes text to have transparent background but still be clickable
 * Context menu when right click on taskbar icon to restore, close, about, settings
 * Left click on taskbar icon => toggle main form visibility
+* Make main for exactly square, align clock text centered via CSS
+* Extract HTML + CSS to configuration files
+* Remove unused resources, images
+* Move all application text to resource file, make localized texts in Swedish and English
+* Add support for English clock text (Swedish + English)
 * <b>Windows Installer (.MSI) with:</b>
 - Copyright text + contributions
-- Choose destination folder
-- Options selection (start with windows, start minimized, automatically check for updates, minimize to taskbar, always on top)
-- Question to install for Current User or All Users
-- Question 'Add application shortcut on the Desktop?'
-- Question 'Add application to the Start Menu?' (Start menu\Voltura AB\<application name>\<Application>.exe, website link, uninstall link)
-- Question 'Start application when setup is complete?' 
-
-* Bonus/easter egg; double click on time window => time sentence copied to clipboard + time read out in human voice (audio)
+- Two ways to install; Default or Customized
+- Customized install options;
+ - Choose destination folder (default: PROGRAM FILES\Voltura AB\<Application name>)
+ - Options selection (Start with Windows (default: no), Automatically check for updates (default: no)) 
+ - Question to install for Current User or All Users (default: Current User)
+ - Question 'Add application shortcut on the Desktop?' (default: yes)
+ - Question 'Add application to the Start Menu?' (Start menu\Voltura AB\<application name>\<Application>.exe, website link, uninstall link) (default: yes)
+ - Question 'Start application when setup is complete?' (default: yes)
+* <b>Bonus features:</b>
+- Easter egg; double click on time text => time sentence copied to clipboard + time read out in human voice (audio)
+- Button with Shortcut to change Windows time
+- Option (checkbox, default: unchecked) 'Also display numeric time', if checked, display time on main form below clock text
