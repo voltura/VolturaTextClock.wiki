@@ -10,14 +10,16 @@
 - Start minimized
 - Automatically check for updates (checkbox + button 'Check now')
 - Font selection (selected monospace system fonts in custom dropdown)
-- Font color selection (select color by palette, color visible in options)
-- Font glow on/off (default on)
+- Active time word font color selection (select color by palette, color visible in options)
+- Inactive time word font color selection (select color by palette, color visible in options)
+- Font glow effect on/off (default on)
 - <del>Option to pin / unpin (Always on top)</del> <b> - DONE!</b>
 * <del>Feature: Remember window position</del>
 * <del>Feature: Neon glow effect for active time words</del> <b> - DONE!</b>
 * <del>Configuration file</del> <b> - DONE!</b>
 * Change buttons to icons
 * Feature: Icons to change color on mouse over
+* Clock text displayed in language matching system if no user selection has been made (config file entry) if language not matching system default to English)
 * Cleanup icons / images to have transparent background
 * Move program settings to subfolder with program name
 * <b>Add about form with:</b>
@@ -50,3 +52,5 @@
 - Easter egg; double click on time text => time sentence copied to clipboard + time read out in human voice (audio)
 - Button with Shortcut to change Windows time
 - Option (checkbox, default: unchecked) 'Also display numeric time', if checked, display time on main form below clock text
+- Neon flicker (option checkbox, default: off/unchecked)
+- Theme support (Select existing template, edit, create) (fonts, colors, glow, flicker, background image)
