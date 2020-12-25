@@ -1,7 +1,6 @@
-# Welcome to the QlocktwoClone wiki!
+# Welcome to the VolturaTextClock wiki!
 
 ## Roadmap to official release:
-* Rename application - name <b>TBD</b>
 * Custom background image + select image from embedded templates
 * <b>Options/settings:</b> 
 - Clock text language dropdown (English, Swedish)
